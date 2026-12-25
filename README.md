@@ -19,3 +19,9 @@ A 1024×1024 paper-style scorecard for **ajikaka77-golf**'s Wisp Open round (run
 - `python3 card.py` — deterministic render (seed 20261226, stdlib + Pillow) writing `card.png`.
 - `python3 main.py` — entrypoint that writes `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`), re-rendering via `card.py` when Pillow is available, with a `card.b64` embedded snapshot fallback.
 - Entry image: `card.png` / `entry.png` is **170,085 bytes**, comfortably under the 1 MiB gate.
+
+## Entry
+
+[![make.fun · u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
+[![rank](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/ajikaka77/wisp-open-golf-card-1226/rank.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
+[![reward](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/ajikaka77/wisp-open-golf-card-1226/reward.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
